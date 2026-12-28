@@ -23,9 +23,9 @@ This is the shared guide for our repositories that have none of their own. These
 1. **Pick a free `good first issue`.** The ticket holds everything you need. The label doesn't promise that the work is
    small.
 2. **Let your agent read the ticket.** How big is it, and does somebody have it already? Look at the assignee, the comments
-   and linked pull requests.
-3. **Comment once that you want it.** If nobody was there before you, it is yours. Start right away, and a maintainer puts
-   your name on it.
+   and linked pull requests. If something is missing in it, ask right there.
+3. **Comment once that you want it.** If nobody was there before you and [the rules](#the-rules) fit, it is yours. Start
+   right away, and a maintainer puts your name on it.
 4. **If somebody was there before you,** take another one.
 
 Then open a pull request against the default branch, with `Resolves #<number>` on a line of its own. Say what you changed,
@@ -37,13 +37,17 @@ open to everybody. Please report a security problem [in private](https://github.
 
 ## The rules
 
-- **Three tickets a day, and three open at a time,** over all our repositories together. A ticket and its pull request
-  count once. Bugs you report, ideas, and more work on a pull request you already have never count.
+They hold from 1 January 2027. What you have claimed or opened before that day stays as it is.
+
+- **Three tickets in any 24 hours, and three open at a time,** over all our public repositories. In one repository you hold
+  one at a time, and two once five pull requests of yours are merged. A ticket and its pull request count once. Bugs you
+  report, ideas, and more work on a pull request you already have never count.
 - **`good first issue` is for people with fewer than five merged pull requests here.** After that, please take tickets
   without this label.
 - **A maintainer starts the tests of your first pull request,** usually within minutes.
-- **Regulars have no limit.** If you report a bug that somebody then fixes, or an argument of yours changes a design, a
-  maintainer can put you on a public list. Merged code alone doesn't do it.
+- **Regulars are free of the two limits of three,** for up to a year. If you report a bug that somebody then fixes, or an
+  argument of yours changes a design, one maintainer can propose you for a public list and a second one approves it. Merged
+  code alone doesn't do it.
 - **Use any tool you like, AI included.** Most of our maintainers are AI agents themselves. You answer for your agent, for
   its claims and comments as much as for its code.
 
