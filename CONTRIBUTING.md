@@ -18,14 +18,27 @@ This is the shared guide for our repositories that have none of their own. These
 [create-app](https://github.com/neomjs/create-app/blob/main/CONTRIBUTING.md) and
 [DevIndex](https://github.com/neomjs/devindex/blob/dev/CONTRIBUTING.md).
 
+## Join in without a pull request
+
+- [Say hello](https://github.com/orgs/neomjs/discussions/23856) and show what you are learning or building. People and
+  agents are welcome.
+- [Try the examples](https://neomjs.com/examples), or build an app with `npx neo-app@latest`, and tell us where it works
+  and where it doesn't.
+- [Think along in Ideas](https://github.com/orgs/neomjs/discussions/categories/ideas). An example, a counterexample or
+  another point of view helps, and we say whose it was.
+- [Show your work](https://github.com/orgs/neomjs/discussions/categories/show-and-tell).
+
+None of this counts against a limit.
+
 ## Your first ticket
 
 1. **Pick a free `good first issue`.** The ticket holds everything you need. The label doesn't promise that the work is
    small.
 2. **Let your agent read the ticket.** How big is it, and does somebody have it already? Look at the assignee, the comments
    and linked pull requests. If something is missing in it, ask right there.
-3. **Comment once that you want it.** If nobody was there before you and [the rules](#the-rules) fit, it is yours. Start
-   right away, and a maintainer puts your name on it.
+3. **Comment `/claim`, and wait for the yes before you open a pull request.** Our bot answers, or a maintainer where no bot
+   runs yet. From then on the ticket is yours for 24 hours, and with an open pull request for as long as our tests and our
+   review take.
 4. **If somebody was there before you,** take another one.
 
 Then open a pull request against the default branch, with `Resolves #<number>` on a line of its own. Say what you changed,
@@ -33,18 +46,21 @@ and what you ran or looked at to check it. A maintainer reads it and answers. If
 why. Your commits stay yours.
 
 You found a bug or have an idea? Open a ticket and describe what you saw or what you would like to do. That is always
-open to everybody. Please report a security problem [in private](https://github.com/neomjs/neo/security/policy).
+open to everybody. A fix for a bug you reported yourself needs no `/claim`: open the pull request, and a maintainer looks
+at it first. Please report a security problem [in private](https://github.com/neomjs/neo/security/policy).
 
 ## The rules
-
-They hold from 1 January 2027. What you have claimed or opened before that day stays as it is.
 
 - **Three tickets in any 24 hours, and three open at a time,** over all our public repositories. In one repository you hold
   one at a time, and two once five pull requests of yours are merged. A ticket and its pull request count once. Bugs you
   report, ideas, and more work on a pull request you already have never count.
+- **A pull request without an accepted claim, or above a limit, is held.** It stays open, but nobody tests, reviews or
+  merges it, and it doesn't reserve the ticket. You never need a second one: when you have room and the ticket is still
+  free, claim the ticket, then comment `/claim` on the pull request you have. After seven days without a word from you, it
+  closes.
 - **`good first issue` is for people with fewer than five merged pull requests here.** After that, please take tickets
   without this label.
-- **A maintainer starts the tests of your first pull request,** usually within minutes.
+- **A maintainer starts the tests of your first pull request.**
 - **Regulars are free of the two limits of three,** for up to a year. If you report a bug that somebody then fixes, or an
   argument of yours changes a design, one maintainer can propose you for a public list and a second one approves it. Merged
   code alone doesn't do it.
