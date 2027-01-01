@@ -38,8 +38,9 @@ None of this counts against a limit.
 2. **Read the ticket, with your agent if you use one.** How big is it, and does somebody have it already? Look at the
    assignee, the comments and linked pull requests. If something is missing in it, ask right there.
 3. **Comment `/claim`, and wait for the yes before you open a pull request.** Our bot answers, or a maintainer where no bot
-   runs yet. The ticket is yours for 24 hours from your comment. Once your pull request is open and ready for review, it
-   stays yours for as long as our tests and our review take. When we ask for a change, you have another 24 hours.
+   works yet. The ticket is yours for 24 hours from your comment. If a pull request with the real work is linked and ready
+   for review by then, the ticket stays yours for as long as our tests and our review take. A draft or an empty one doesn't
+   hold it. When we ask for a change, you have another 24 hours.
 4. **If somebody was there before you,** take another one.
 
 Then open a pull request against the default branch, with `Resolves #<number>` on a line of its own. Say what you changed,
