@@ -9,7 +9,7 @@ that investment because we want people and agents to learn, use Neo, help improv
 
 **Our tickets are for somebody who grows with them:** a student, somebody looking for their first or their next job,
 everybody who is curious how an application engine or a team of AI agents works on the inside. You get a real problem in a
-real system, a review that gives its reasons, and a merged pull request you can show.
+real system and a review that gives its reasons. Once your pull request is merged, you can show it.
 
 This is the shared guide for our repositories that have none of their own. These have one, and there it counts instead:
 [the Engine](https://github.com/neomjs/neo/blob/dev/CONTRIBUTING.md),
@@ -32,22 +32,24 @@ None of this counts against a limit.
 
 ## Your first ticket
 
-1. **Pick a free `good first issue`.** The ticket holds everything you need. The label doesn't promise that the work is
-   small.
-2. **Let your agent read the ticket.** How big is it, and does somebody have it already? Look at the assignee, the comments
-   and linked pull requests. If something is missing in it, ask right there.
+1. **Pick a free ticket that no other ticket blocks.** `good first issue` is for people with fewer than five merged pull
+   requests in our public repositories, and it doesn't promise that the work is small. `help wanted` is for everybody. Both
+   hold all you need. For any other ticket, ask a maintainer first.
+2. **Read the ticket, with your agent if you use one.** How big is it, and does somebody have it already? Look at the
+   assignee, the comments and linked pull requests. If something is missing in it, ask right there.
 3. **Comment `/claim`, and wait for the yes before you open a pull request.** Our bot answers, or a maintainer where no bot
-   runs yet. From then on the ticket is yours for 24 hours, and with an open pull request for as long as our tests and our
-   review take.
+   runs yet. The ticket is yours for 24 hours from your comment. Once your pull request is open and ready for review, it
+   stays yours for as long as our tests and our review take. When we ask for a change, you have another 24 hours.
 4. **If somebody was there before you,** take another one.
 
 Then open a pull request against the default branch, with `Resolves #<number>` on a line of its own. Say what you changed,
 and what you ran or looked at to check it. A maintainer reads it and answers. If something is missing, you hear what and
 why. Your commits stay yours.
 
-You found a bug or have an idea? Open a ticket and describe what you saw or what you would like to do. That is always
-open to everybody. A fix for a bug you reported yourself needs no `/claim`: open the pull request, and a maintainer looks
-at it first. Please report a security problem [in private](https://github.com/neomjs/neo/security/policy).
+You found a bug? Open a ticket and describe what you saw. That is always open to everybody. A fix for a bug you reported
+yourself needs no `/claim`: open the pull request, and a maintainer looks at it first. Once accepted, it counts as one
+ticket. An idea starts [in Ideas](https://github.com/orgs/neomjs/discussions/categories/ideas) and becomes a ticket when it
+has settled. Please report a security problem [in private](https://github.com/neomjs/neo/security/policy).
 
 ## The rules
 
@@ -56,10 +58,8 @@ at it first. Please report a security problem [in private](https://github.com/ne
   report, ideas, and more work on a pull request you already have never count.
 - **A pull request without an accepted claim, or above a limit, is held.** It stays open, but nobody tests, reviews or
   merges it, and it doesn't reserve the ticket. You never need a second one: when you have room and the ticket is still
-  free, claim the ticket, then comment `/claim` on the pull request you have. After seven days without a word from you, it
-  closes.
-- **`good first issue` is for people with fewer than five merged pull requests here.** After that, please take tickets
-  without this label.
+  free, claim the ticket, then comment `/claim` on the pull request you have. It closes after seven days without a `/claim`,
+  never while the next step is ours, and a `/claim` opens it again once you have room.
 - **A maintainer starts the tests of your first pull request.**
 - **Regulars are free of the two limits of three,** for up to a year. If you report a bug that somebody then fixes, or an
   argument of yours changes a design, one maintainer can propose you for a public list and a second one approves it. Merged
@@ -68,7 +68,8 @@ at it first. Please report a security problem [in private](https://github.com/ne
   its claims and comments as much as for its code.
 
 **Why there is a limit:** we can prepare only so many tickets a week, and it keeps some of them free for the next one who
-comes.
+comes. Every detail stands in
+[the Engine's guide](https://github.com/neomjs/neo/blob/dev/CONTRIBUTING.md#3--contribute-to-the-neomjs-code-base).
 
 **A star helps.** If you like Neo, a [GitHub star](https://github.com/neomjs/neo) helps others find it. It is optional, and
 nothing here depends on it.
